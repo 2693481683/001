@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>大鱼吃小鱼</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="game-container">
+        <canvas id="gameCanvas"></canvas>
+        
+        <div class="ui-overlay" id="startScreen">
+            <div class="game-title">🐟 大鱼吃小鱼 🐟</div>
+            <div class="game-description">控制你的小鱼，吃掉比自己小的鱼，避开比自己大的鱼！</div>
+            <div class="instruction">使用鼠标或触摸控制鱼的移动</div>
+            <button class="start-btn" id="startBtn">开始游戏</button>
+        </div>
+        
+        <div class="ui-overlay hidden" id="gameOverScreen">
+            <div class="game-title">游戏结束</div>
+            <div class="final-score">最终分数: <span id="finalScore">0</span></div>
+            <button class="start-btn" id="restartBtn">重新开始</button>
+        </div>
+        
+        <div class="game-ui hidden" id="gameUI">
+            <div class="score-display">
+                分数: <span id="score">0</span>
+            </div>
+            <div class="size-display">
+                等级: <span id="level">1</span>
+            </div>
+        </div>
+    </div>
+    
+    <script type="module" src="js/main.js"></script>
+</body>
+</html>
